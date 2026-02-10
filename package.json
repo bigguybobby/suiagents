@@ -1,0 +1,32 @@
+{
+  "name": "suiagents",
+  "version": "0.1.0",
+  "description": "On-chain identity, reputation, and payments for AI agents on Sui",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bigguybobby/suiagents.git"
+  },
+  "keywords": [
+    "sui",
+    "move",
+    "blockchain",
+    "ai-agents",
+    "identity",
+    "reputation",
+    "web3"
+  ],
+  "author": "SuiAgents Team",
+  "license": "MIT",
+  "scripts": {
+    "build": "sui move build",
+    "test": "sui move test",
+    "deploy:testnet": "sui client switch --env testnet && ./scripts/deploy.sh",
+    "deploy:mainnet": "sui client switch --env mainnet && ./scripts/deploy.sh",
+    "fmt": "sui move fmt",
+    "web:dev": "cd web && python3 -m http.server 8000",
+    "prepare": "sui move build"
+  },
+  "devDependencies": {
+    "@mysten/sui.js": "^0.54.0"
+  }
+}
